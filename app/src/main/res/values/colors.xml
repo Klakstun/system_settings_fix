@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 色板（浅色模式，绿色系 OPPO 品牌基准色） -->
+    <color name="primary">#006D33</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="primaryContainer">#9BF6B3</color>
+    <color name="onPrimaryContainer">#00210C</color>
+    <color name="secondary">#506352</color>
+    <color name="onSecondary">#FFFFFF</color>
+    <color name="secondaryContainer">#D3E8D4</color>
+    <color name="onSecondaryContainer">#0D1F12</color>
+    <color name="tertiary">#3C6472</color>
+    <color name="onTertiary">#FFFFFF</color>
+    <color name="tertiaryContainer">#C0E9FA</color>
+    <color name="onTertiaryContainer">#001F28</color>
+    <color name="error">#BA1A1A</color>
+    <color name="onError">#FFFFFF</color>
+    <color name="errorContainer">#FFDAD6</color>
+    <color name="onErrorContainer">#410002</color>
+    <color name="background">#F6FBF2</color>
+    <color name="onBackground">#181D18</color>
+    <color name="surface">#F6FBF2</color>
+    <color name="onSurface">#181D18</color>
+    <color name="surfaceVariant">#DDE5DB</color>
+    <color name="onSurfaceVariant">#414941</color>
+    <color name="outline">#727970</color>
+    <color name="outlineVariant">#C1C9C0</color>
+</resources>

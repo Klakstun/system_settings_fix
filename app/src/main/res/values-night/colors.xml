@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 色板（深色模式） -->
+    <color name="primary">#80DB95</color>
+    <color name="onPrimary">#003919</color>
+    <color name="primaryContainer">#005228</color>
+    <color name="onPrimaryContainer">#9BF6B3</color>
+    <color name="secondary">#B7CCBA</color>
+    <color name="onSecondary">#223529</color>
+    <color name="secondaryContainer">#384B3E</color>
+    <color name="onSecondaryContainer">#D3E8D4</color>
+    <color name="tertiary">#A4CDDF</color>
+    <color name="onTertiary">#0B3542</color>
+    <color name="tertiaryContainer">#254C59</color>
+    <color name="onTertiaryContainer">#C0E9FA</color>
+    <color name="error">#FFB4AB</color>
+    <color name="onError">#690005</color>
+    <color name="errorContainer">#93000A</color>
+    <color name="onErrorContainer">#FFDAD6</color>
+    <color name="background">#101410</color>
+    <color name="onBackground">#DFE4DC</color>
+    <color name="surface">#101410</color>
+    <color name="onSurface">#DFE4DC</color>
+    <color name="surfaceVariant">#414941</color>
+    <color name="onSurfaceVariant">#C1C9C0</color>
+    <color name="outline">#8B938B</color>
+    <color name="outlineVariant">#414941</color>
+</resources>
