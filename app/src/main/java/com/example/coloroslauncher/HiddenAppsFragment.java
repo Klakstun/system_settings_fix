@@ -2,7 +2,6 @@ package com.example.coloroslauncher;
 
 import android.app.AlertDialog;
 import android.content.ComponentName;
-import android.content.Intent;
 import android.content.pm.ActivityInfo;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageInfo;
@@ -72,21 +71,40 @@ public class HiddenAppsFragment extends Fragment {
         PackageManager pm = getContext().getPackageManager();
         try {
             PackageInfo pi = pm.getPackageInfo(app.packageName, PackageManager.GET_ACTIVITIES);
-            if (pi.activities != null) {
-                for (ActivityInfo ai : pi.activities) {
-                    if (ai.exported) {
-                        Intent i = new Intent();
-                        i.setComponent(new ComponentName(app.packageName, ai.name));
-                        i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-                        startActivity(i);
-                        return;
-                    }
-                }
+            if (pi.activities == null || pi.activities.length == 0) {
+                toast("该应用没有可启动的组件");
+                return;
             }
-            toast("未找到可启动的界面");
+            ActivityInfo target = pickActivity(pi);
+            launchViaRoot(app.packageName + "/" + target.name, app.label);
         } catch (Exception e) {
             toast("无法启动：" + e.getMessage());
         }
+    }
+
+    /** 优先选已导出的 Activity，否则取第一个（root 下可启动非导出组件） */
+    private ActivityInfo pickActivity(PackageInfo pi) {
+        for (ActivityInfo ai : pi.activities) {
+            if (ai.exported) return ai;
+        }
+        return pi.activities[0];
+    }
+
+    /** 通过 root 的 am start 拉起组件 */
+    private void launchViaRoot(String component, String label) {
+        new Thread(() -> {
+            String out = RootShell.exec("am start -n " + component);
+            if (getActivity() == null) return;
+            getActivity().runOnUiThread(() -> {
+                if (out == null) {
+                    toast("启动失败：未获取 root 权限");
+                } else if (out.contains("Error") || out.contains("error") || out.contains("Exception")) {
+                    toast("启动失败：" + out);
+                } else {
+                    toast("已启动 " + label);
+                }
+            });
+        }).start();
     }
 
     private void askManualLaunch() {
@@ -136,10 +154,7 @@ public class HiddenAppsFragment extends Fragment {
                 }
                 cn = new ComponentName(spec, found.name);
             }
-            Intent i = new Intent();
-            i.setComponent(cn);
-            i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-            startActivity(i);
+            launchViaRoot(cn.getPackageName() + "/" + cn.getClassName(), spec);
         } catch (Exception e) {
             toast("无法启动：" + e.getMessage());
         }
