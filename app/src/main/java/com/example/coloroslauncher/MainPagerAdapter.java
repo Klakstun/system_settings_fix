@@ -17,11 +17,14 @@ public class MainPagerAdapter extends FragmentStateAdapter {
         if (position == 0) {
             return new SettingsFragment();
         }
-        return new HiddenAppsFragment();
+        if (position == 1) {
+            return new HiddenAppsFragment();
+        }
+        return new RootFragment();
     }
 
     @Override
     public int getItemCount() {
-        return 2;
+        return 3;
     }
 }

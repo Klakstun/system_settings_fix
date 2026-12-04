@@ -27,8 +27,10 @@ public class MainActivity extends AppCompatActivity {
         new TabLayoutMediator(tabs, pager, (tab, position) -> {
             if (position == 0) {
                 tab.setText(R.string.tab_settings);
-            } else {
+            } else if (position == 1) {
                 tab.setText(R.string.tab_hidden);
+            } else {
+                tab.setText(R.string.tab_root);
             }
         }).attach();
     }

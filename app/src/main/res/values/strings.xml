@@ -6,4 +6,5 @@
     <string name="tab_hidden">隐藏应用</string>
     <string name="hidden_hint">系统内置但默认无桌面图标的应用，点击尝试启动</string>
     <string name="manual_launch">手动启动</string>
+    <string name="tab_root">Root 工具</string>
 </resources>
