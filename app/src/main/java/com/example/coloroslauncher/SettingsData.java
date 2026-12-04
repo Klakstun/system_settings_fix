@@ -24,13 +24,16 @@ public class SettingsData {
         action(list, "无线和网络", Settings.ACTION_WIRELESS_SETTINGS);
         action(list, "Wi-Fi", Settings.ACTION_WIFI_SETTINGS);
         action(list, "Wi-Fi IP 设置", Settings.ACTION_WIFI_IP_SETTINGS);
+        action(list, "Wi-Fi 添加网络", "android.settings.WIFI_ADD_NETWORKS");
         action(list, "蓝牙", Settings.ACTION_BLUETOOTH_SETTINGS);
+        action(list, "蓝牙配对", "android.settings.BLUETOOTH_PAIRING_SETTINGS");
         action(list, "飞行模式", Settings.ACTION_AIRPLANE_MODE_SETTINGS);
         action(list, "移动网络 / 运营商", Settings.ACTION_NETWORK_OPERATOR_SETTINGS);
         action(list, "数据漫游", Settings.ACTION_DATA_ROAMING_SETTINGS);
         action(list, "数据使用量", Settings.ACTION_DATA_USAGE_SETTINGS);
         action(list, "接入点名称 (APN)", Settings.ACTION_APN_SETTINGS);
         action(list, "VPN", Settings.ACTION_VPN_SETTINGS);
+        action(list, "私有 DNS", "android.settings.PRIVATE_DNS_SETTINGS");
         action(list, "NFC", Settings.ACTION_NFC_SETTINGS);
         action(list, "NFC 触碰付款", Settings.ACTION_NFC_PAYMENT_SETTINGS);
         action(list, "Android Beam (NFC 分享)", Settings.ACTION_NFCSHARING_SETTINGS);
@@ -46,22 +49,30 @@ public class SettingsData {
         action(list, "勿扰模式访问", Settings.ACTION_NOTIFICATION_POLICY_ACCESS_SETTINGS);
         action(list, "免打扰条件提供者", Settings.ACTION_CONDITION_PROVIDER_SETTINGS);
         action(list, "屏保 / 休眠", Settings.ACTION_DREAM_SETTINGS);
+        action(list, "护眼模式 / 夜间显示", "android.settings.NIGHT_DISPLAY_SETTINGS");
+        action(list, "色彩模式", "android.settings.COLOR_MODE_SETTINGS");
+        action(list, "字体大小", "android.settings.FONT_SIZE_SETTINGS");
 
         header(list, "应用与通知");
         action(list, "应用管理", Settings.ACTION_MANAGE_APPLICATIONS_SETTINGS);
         action(list, "所有应用", Settings.ACTION_MANAGE_ALL_APPLICATIONS_SETTINGS);
         pkgData(list, "应用详情", Settings.ACTION_APPLICATION_DETAILS_SETTINGS);
         action(list, "默认应用", Settings.ACTION_MANAGE_DEFAULT_APPS_SETTINGS);
+        action(list, "打开链接 / 已验证链接", "android.settings.MANAGE_DOMAIN_URLS");
         action(list, "通知管理", Settings.ACTION_ALL_APPS_NOTIFICATION_SETTINGS);
         pkgExtra(list, "应用通知", Settings.ACTION_APP_NOTIFICATION_SETTINGS);
         action(list, "通知使用权", Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS);
+        action(list, "通知助手", "android.settings.NOTIFICATION_ASSISTANT_SETTINGS");
         action(list, "画中画", "android.settings.PICTURE_IN_PICTURE_SETTINGS");
+        action(list, "应用搜索", "android.settings.APP_SEARCH_SETTINGS");
 
         header(list, "权限与安全");
         action(list, "未知来源应用安装", Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES);
         pkgData(list, "所有文件访问权限", Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION);
         action(list, "悬浮窗权限", Settings.ACTION_MANAGE_OVERLAY_PERMISSION);
         action(list, "修改系统设置", Settings.ACTION_MANAGE_WRITE_SETTINGS);
+        pkgData(list, "精确闹钟权限", "android.settings.REQUEST_SCHEDULE_EXACT_ALARM");
+        action(list, "设备管理器", "android.settings.MANAGE_DEVICE_ADMINS");
         action(list, "安全", Settings.ACTION_SECURITY_SETTINGS);
         action(list, "隐私", Settings.ACTION_PRIVACY_SETTINGS);
         action(list, "位置信息", Settings.ACTION_LOCATION_SOURCE_SETTINGS);
@@ -72,6 +83,7 @@ public class SettingsData {
         header(list, "账户与同步");
         action(list, "同步设置", Settings.ACTION_SYNC_SETTINGS);
         action(list, "添加账户", Settings.ACTION_ADD_ACCOUNT);
+        action(list, "多用户", "android.settings.USER_SETTINGS");
 
         header(list, "电池与存储");
         action(list, "电池", Settings.ACTION_BATTERY_SAVER_SETTINGS);
@@ -92,16 +104,21 @@ public class SettingsData {
 
         header(list, "无障碍");
         action(list, "无障碍", Settings.ACTION_ACCESSIBILITY_SETTINGS);
+        action(list, "无障碍详情", "android.settings.ACCESSIBILITY_DETAILS_SETTINGS");
         action(list, "字幕", Settings.ACTION_CAPTIONING_SETTINGS);
         action(list, "打印", Settings.ACTION_PRINT_SETTINGS);
 
         header(list, "系统与关于");
         action(list, "日期与时间", Settings.ACTION_DATE_SETTINGS);
         action(list, "主屏幕", Settings.ACTION_HOME_SETTINGS);
+        action(list, "手势", "android.settings.GESTURE_SETTINGS");
+        action(list, "系统更新", "android.settings.SYSTEM_UPDATE_SETTINGS");
+        action(list, "设备名称", "android.settings.DEVICE_NAME");
         action(list, "快速启动", Settings.ACTION_QUICK_LAUNCH_SETTINGS);
         action(list, "WebView 实现", Settings.ACTION_WEBVIEW_SETTINGS);
         action(list, "钱包", Settings.ACTION_QUICK_ACCESS_WALLET_SETTINGS);
         action(list, "开发者选项", Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS);
+        action(list, "无线调试", "android.settings.WIRELESS_DEBUGGING_SETTINGS");
         action(list, "关于设备", Settings.ACTION_DEVICE_INFO_SETTINGS);
         action(list, "设置搜索", Settings.ACTION_SEARCH_SETTINGS);
 
